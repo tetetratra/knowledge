@@ -30,6 +30,12 @@ tags: "Rails, Ruby_on_Rails, require, SPA, CSRF, Passkey, 認証"
   - 期限は自在
 - ログレベルの設定
   - [Railsのログを理解する-ログの基礎知識- - Qiita](https://qiita.com/sobameshi0901/items/b963e7046e2ae8b8e813)
+- ログに出すパラメータを伏せる `config.filter_parameters`
+  - 指定したキー名に一致するリクエストパラメータの値を、ログ上で `[FILTERED]` に置き換える
+  - キー名は部分一致する（`:passw` で `password` も伏せられる）。意図しないキーまで伏せないよう、短すぎる名前は避ける
+  - 新規アプリの初期値はパスワードやトークンなど。生年月日のような個人情報のキーは自分で足す
+  - エラー通知ツールの多くは、この設定を流用してリクエストデータを伏せる
+  - [Configuring Rails Applications - config.filter_parameters](https://guides.rubyonrails.org/configuring.html#config-filter-parameters)
 - バッチ処理をしたいとき
   - [Railsでバッチを書く時によく使うrails runnerとrake taskの違い - Qiita](https://qiita.com/rllllho/items/672e336a03335cba6b34)
     - rails runner は rails 環境でスクリプトが実行されるのが良さそう
@@ -86,6 +92,12 @@ tags: "Rails, Ruby_on_Rails, require, SPA, CSRF, Passkey, 認証"
   - [Classic から Zeitwerk への移行 - Railsガイド](https://railsguides.jp/classic_to_zeitwerk_howto.html)
   - 自動読み込みパス（autoload path）
     - >自動読み込みパス（autoload path）とは、その中身が自動読み込みの対象となるアプリケーションディレクトリを指します（app/modelsなど）。これらのディレクトリはルート名前空間`Object`を表します。
+  - `config.autoload_lib(ignore: %w[assets tasks])`
+    - `lib` 配下を自動読み込みの対象にする設定。Rails 7.1 で加わった
+    - `ignore` に挙げたサブディレクトリは、対象から外れる
+    - Rails 7.1 以降に新しく作ったアプリの `config/application.rb` には、初めから書かれている。既存のアプリには自動では入らず、`bin/rails app:update` で雛形を取り込んだときに入る
+    - 対象になったファイルは、`require` を書かなくても定数名を参照した時点で読み込まれる。eager load が有効な環境では、起動時にまとめて読み込まれる
+    - 出典：[Autoloading and Reloading Constants - Rails Guides](https://guides.rubyonrails.org/autoloading_and_reloading_constants.html#config-autoload-lib-ignore)
 - Zeitwerk（ツァイトヴェルク）のしくみ
   - [fxn/zeitwerk: Efficient and thread-safe code loader for Ruby](https://github.com/fxn/zeitwerk)
     - リポジトリ

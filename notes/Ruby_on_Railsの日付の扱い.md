@@ -33,3 +33,13 @@ tags: "Ruby_on_Rails, Ruby_on_Rails_Tips, タイムゾーン, Docker, ActiveReco
       - `X日9時(JST)` → `X日0時(UST)`
       - `X日10時(JST)` → `X日1時(UST)`
   - パーフェクトRuby on RailsではActiveSupport::TimeWithZoneへの統一を推奨している
+- `ActiveSupport.to_time_preserves_timezone`
+  - `ActiveSupport::TimeWithZone#to_time` が返す `Time` に、元の値のタイムゾーン情報をどこまで持たせるかを決める設定
+  - 値ごとの挙動
+    - `false`：OS のタイムゾーンのオフセットに変える
+    - `true`、`:offset`：元の値の UTC オフセットだけを持つ
+    - `:zone`：元の値のタイムゾーンを持つ
+  - Rails 8.0 で `:offset` と `:zone` が加わった。`:offset` は 7.2 までの `true` と同じ挙動で、8.0 の既定値は `:zone` である
+  - Rails 8.0 では、`:zone` 以外を設定すると非推奨警告が出る
+  - Rails 8.1 では、`to_time` はこの設定を見ず、常に `:zone` の挙動になる。設定すること自体が非推奨になり、8.2 で削除される予定である
+  - 出典：rails/rails の `activesupport/lib/active_support/time_with_zone.rb` と `activesupport/lib/active_support.rb`（各バージョンのタグ）
