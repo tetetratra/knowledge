@@ -1,5 +1,5 @@
 ---
-tags: "Rails, Ruby_on_Rails, require, SPA, CSRF, Passkey, 認証"
+tags: "Rails, Ruby on Rails, require, SPA, CSRF, Passkey, 認証"
 ---
 
 # Ruby on Rails Tips

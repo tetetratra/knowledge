@@ -1,5 +1,5 @@
 ---
-tags: "gem, Github_Actions, bundler, ライブラリアップデート"
+tags: "gem, GitHub Actions, bundler, ライブラリアップデート"
 ---
 
 # Dependabot

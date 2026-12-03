@@ -1,5 +1,5 @@
 ---
-tags: "gem, Ruby_on_Rails_test, テスト, RSpec スタイルガイド"
+tags: "gem, Ruby on Rails test, テスト, RSpec スタイルガイド"
 ---
 
 # RSpec

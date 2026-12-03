@@ -1,5 +1,5 @@
 ---
-tags: "ActiveRecord, データベース, SQL, Ruby_on_Rails, find_each, in_batches, each_ids, pluck, クエリキャッシュ, MySQL, 遅延評価"
+tags: "ActiveRecord, データベース, SQL, Ruby on Rails, find_each, in_batches, each_ids, pluck, クエリキャッシュ, MySQL, 遅延評価"
 ---
 
 # find_each VS in_batches VS 独自each_ids

@@ -1,5 +1,5 @@
 ---
-tags: "gem, Ruby_on_Rails, Administrate, ActiveAdmin"
+tags: "gem, Ruby on Rails, Administrate, ActiveAdmin"
 ---
 
 # Administrate

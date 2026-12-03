@@ -1,5 +1,5 @@
 ---
-tags: "html, Ruby_on_Rails_view"
+tags: "html, Ruby on Rails view"
 ---
 
 # haml

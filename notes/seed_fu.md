@@ -1,5 +1,5 @@
 ---
-tags: "gem, Ruby_on_Rails"
+tags: "gem, Ruby on Rails"
 ---
 
 # seed_fu

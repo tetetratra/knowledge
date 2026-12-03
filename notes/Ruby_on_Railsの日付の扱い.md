@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, Ruby_on_Rails_Tips, タイムゾーン, Docker, ActiveRecord, 日付, 時刻, ActiveSupport::TimeWithZone, パーフェクトRuby on Rails"
+tags: "Ruby on Rails, Ruby on Rails Tips, タイムゾーン, Docker, ActiveRecord, 日付, 時刻, ActiveSupport::TimeWithZone, パーフェクトRuby on Rails"
 ---
 
 # Ruby on Railsの日付の扱い

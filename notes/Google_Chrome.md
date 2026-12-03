@@ -1,5 +1,5 @@
 ---
-tags: "ブラウザ, JavaScript, chrome remote, chrome_remote, gem, ferrum, Chrome DevTools, kiosk, Chrome"
+tags: "ブラウザ, JavaScript, chrome remote, gem, ferrum, Chrome DevTools, kiosk, Chrome"
 ---
 
 # Google Chrome

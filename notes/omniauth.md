@@ -1,5 +1,5 @@
 ---
-tags: "認証, OAuth, gem, Ruby_on_Rails, devise, omniauth"
+tags: "認証, OAuth, gem, Ruby on Rails, devise, omniauth"
 ---
 
 # omniauth

@@ -1,5 +1,5 @@
 ---
-tags: "RubyKaigi_2022, YJIT, IR, Ruby, YARV, LBBV"
+tags: "RubyKaigi 2022, YJIT, IR, Ruby, YARV, LBBV"
 ---
 
 # Building a Lightweight IR and Backend for YJIT

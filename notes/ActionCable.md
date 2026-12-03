@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, リアルタイム通信"
+tags: "Ruby on Rails, リアルタイム通信"
 ---
 
 # ActionCable

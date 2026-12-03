@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, Rack, Puma, Grape, HTTP, ストリーミング, エラー処理"
+tags: "Ruby on Rails, Rack, Puma, Grape, HTTP, ストリーミング, エラー処理"
 ---
 
 # Pumaはレスポンスbodyの要素ごとにソケットへ書き込む

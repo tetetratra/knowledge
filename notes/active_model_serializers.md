@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, Ruby_on_Rails_model, active_model, gem"
+tags: "Ruby on Rails, Ruby on Rails model, Active Model, gem"
 ---
 
 # active model serializers

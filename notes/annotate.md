@@ -1,5 +1,5 @@
 ---
-tags: "gem, Ruby_on_Rails_マイグレーション"
+tags: "gem, Ruby on Rails マイグレーション"
 ---
 
 # annotate

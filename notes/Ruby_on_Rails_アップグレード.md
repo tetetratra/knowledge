@@ -1,5 +1,5 @@
 ---
-tags: "Ruby on Rails, Ruby on Rails tips, Rails"
+tags: "Ruby on Rails, Ruby on Rails Tips, Rails"
 ---
 
 # Ruby on Rails アップグレード

@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, ActiveSupport, バリデーション, with_options"
+tags: "Ruby on Rails, ActiveSupport, バリデーション, with_options"
 ---
 
 # Railsのwith_optionsでは中のifが外側のifを上書きする

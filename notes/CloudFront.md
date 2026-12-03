@@ -1,5 +1,5 @@
 ---
-tags: "AWS, AWS_CloudFront, X-Forwarded-For, IPスプーフィング, CloudFront-Viewer-Address"
+tags: "AWS, AWS CloudFront, X-Forwarded-For, IPスプーフィング, CloudFront-Viewer-Address"
 ---
 
 # CloudFront

@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, Ruby_on_Rails_view, webpack, css, scss"
+tags: "Ruby on Rails, Ruby on Rails view, webpack, css, scss"
 ---
 
 # Webpacker

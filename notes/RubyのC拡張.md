@@ -1,5 +1,5 @@
 ---
-tags: "Ruby, C, MRI, YARV, C_API, gem"
+tags: "Ruby, C, MRI, YARV, C API, gem"
 ---
 
 # RubyのC拡張

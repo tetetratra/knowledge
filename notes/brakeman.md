@@ -1,5 +1,5 @@
 ---
-tags: "gem, Ruby_on_Rails, Brakeman, CI"
+tags: "gem, Ruby on Rails, Brakeman, CI"
 ---
 
 # brakeman

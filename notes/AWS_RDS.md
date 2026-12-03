@@ -1,5 +1,5 @@
 ---
-tags: "AWS, RDS, DB, データベース, Aurora, AWS_Aurora, スロークエリ, CloudWatch, MySQL, Blue/Green Deployments, レプリケーション, ca_srg, binlog, Performance insights"
+tags: "AWS, RDS, DB, データベース, Aurora, AWS Aurora, スロークエリ, CloudWatch, MySQL, Blue/Green Deployments, レプリケーション, ca_srg, binlog, Performance insights"
 ---
 
 # AWS RDS

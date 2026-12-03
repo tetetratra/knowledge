@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, マイグレーション, Ruby_on_Rails_マイグレーション, scope, bulk_insert, bulk, JSON型, SQL, Ruby_on_Rails_test, ActiveRecord"
+tags: "Ruby on Rails, マイグレーション, Ruby on Rails マイグレーション, scope, bulk_insert, bulk, JSON型, SQL, Ruby on Rails test, ActiveRecord"
 ---
 
 # Railsモデルの検証と基本操作

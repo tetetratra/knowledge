@@ -1,5 +1,5 @@
 ---
-tags: "ActiveRecord, MySQL, データベース, Ruby_on_Rails, mysql2, ストリーミング"
+tags: "ActiveRecord, MySQL, データベース, Ruby on Rails, mysql2, ストリーミング"
 ---
 
 # mysql2のstreamオプションでSQLの結果を1行ずつ受け取る

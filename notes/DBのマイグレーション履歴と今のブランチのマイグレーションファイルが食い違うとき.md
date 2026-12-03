@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails_マイグレーション, マイグレーション, migration, Ruby_on_Rails, Active_Record"
+tags: "Ruby on Rails マイグレーション, マイグレーション, migration, Ruby on Rails, Active Record"
 ---
 
 # DBのマイグレーション履歴と今のブランチのマイグレーションファイルが食い違うとき

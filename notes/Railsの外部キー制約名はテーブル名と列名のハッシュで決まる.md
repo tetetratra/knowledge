@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, 外部キー制約, マイグレーション, DB"
+tags: "Ruby on Rails, 外部キー制約, マイグレーション, DB"
 ---
 
 # Railsの外部キー制約名はテーブル名と列名のハッシュで決まる

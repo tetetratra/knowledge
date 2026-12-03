@@ -1,5 +1,5 @@
 ---
-tags: "データベース, マイグレーション, DB, SQL, MySQL, Kaigi on Rails 2023, pt-online-schema-change, Ruby_on_Rails_マイグレーション, Percona Toolkit, gh-ost, 外部キー制約"
+tags: "データベース, マイグレーション, DB, SQL, MySQL, Kaigi on Rails 2023, pt-online-schema-change, Ruby on Rails マイグレーション, Percona Toolkit, gh-ost, 外部キー制約"
 ---
 
 # オンラインDDL

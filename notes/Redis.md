@@ -1,5 +1,5 @@
 ---
-tags: "インメモリデータベース, データベース, NoSQL, KVS, AWS_ElastiCache, Memcached, pod de enginner, sidekiq, ElastiCache, AWS ElastiCache, reinvent, AWS"
+tags: "インメモリデータベース, データベース, NoSQL, KVS, AWS ElastiCache, Memcached, pod de enginner, sidekiq, ElastiCache, reinvent, AWS"
 ---
 
 # Redis

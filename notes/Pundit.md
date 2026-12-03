@@ -1,5 +1,5 @@
 ---
-tags: "Gem, Ruby_on_Rails, 権限管理"
+tags: "Gem, Ruby on Rails, 権限管理"
 ---
 
 # Pundit

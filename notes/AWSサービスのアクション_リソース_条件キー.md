@@ -1,5 +1,5 @@
 ---
-tags: "AWS, AWS_IAM"
+tags: "AWS, AWS IAM"
 ---
 
 # AWS サービスのアクション、リソース、および条件キー

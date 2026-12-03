@@ -1,5 +1,5 @@
 ---
-tags: "非同期処理, sidekiq, gem, Ruby_on_Rails, ActiveRecord, ActiveJob, FOR UPDATE SKIP LOCKED"
+tags: "非同期処理, sidekiq, gem, Ruby on Rails, ActiveRecord, ActiveJob, FOR UPDATE SKIP LOCKED"
 ---
 
 # SolidQueue

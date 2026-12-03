@@ -1,5 +1,5 @@
 ---
-tags: "継続的インテグレーション, continuous_integration, CI改善"
+tags: "継続的インテグレーション, continuous integration, CI改善"
 ---
 
 # CI

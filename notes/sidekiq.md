@@ -1,5 +1,5 @@
 ---
-tags: "ジョブ, job, gem, Ruby_on_Rails, How does Sidekiq work?"
+tags: "ジョブ, job, gem, Ruby on Rails, How does Sidekiq work?"
 ---
 
 # sidekiq

@@ -1,5 +1,5 @@
 ---
-tags: "RubyKaigi_2022, MRI, CRuby, Ruby, Object_Shapes"
+tags: "RubyKaigi 2022, MRI, CRuby, Ruby, Object Shapes"
 ---
 
 # Implementing Object Shapes in CRuby

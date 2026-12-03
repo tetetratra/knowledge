@@ -1,5 +1,5 @@
 ---
-tags: "AWS, Savings_Plan, SP"
+tags: "AWS, Savings Plan, SP"
 ---
 
 # AWS Savings Plan

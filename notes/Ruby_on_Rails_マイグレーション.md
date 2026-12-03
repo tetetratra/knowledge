@@ -1,8 +1,8 @@
 ---
-tags: "Ruby_on_Rails, マイグレーション, migration, Ruby_on_Rails_model, データベース, DB, Active_Job, ActiveRecord::Migration, DBのマイグレーション履歴と今のブランチのマイグレーションファイルが食い違うとき, 外部キー制約, strong_migrations, インフラ設計, レプリケーション"
+tags: "Ruby on Rails, マイグレーション, migration, Ruby on Rails model, データベース, DB, Active Job, ActiveRecord::Migration, DBのマイグレーション履歴と今のブランチのマイグレーションファイルが食い違うとき, 外部キー制約, strong_migrations, インフラ設計, レプリケーション"
 ---
 
-# Ruby_on_Rails_マイグレーション
+# Ruby on Rails マイグレーション
 
 - ActiveRecord::Migration
   - [【Ruby on Rails】マイグレーションに関する主なコマンド一覧 - TKGBlog](https://wild-outdoorlife.com/ruby-on-rails/db-migrate/)

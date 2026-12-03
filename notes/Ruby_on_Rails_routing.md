@@ -1,5 +1,5 @@
 ---
-tags: "Rails, Ruby_on_Rails, Ruby"
+tags: "Rails, Ruby on Rails, Ruby"
 ---
 
 # Ruby on Rails routing

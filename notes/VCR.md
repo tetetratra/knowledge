@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails_test, Rspec, Gem, API, テスト"
+tags: "Ruby on Rails test, Rspec, Gem, API, テスト"
 ---
 
 # VCR

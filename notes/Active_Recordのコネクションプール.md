@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, ActiveRecord, コネクションプール, DB"
+tags: "Ruby on Rails, ActiveRecord, コネクションプール, DB"
 ---
 
 # Active Recordのコネクションプール

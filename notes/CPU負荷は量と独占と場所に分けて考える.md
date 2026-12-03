@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, パフォーマンス, GVL, Puma, スレッド, CPU"
+tags: "Ruby on Rails, パフォーマンス, GVL, Puma, スレッド, CPU"
 ---
 
 # CPU負荷は量と独占と場所に分けて考える

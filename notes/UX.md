@@ -1,5 +1,5 @@
 ---
-tags: "user_experience"
+tags: "user experience"
 ---
 
 # UX

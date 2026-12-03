@@ -1,5 +1,5 @@
 ---
-tags: "Gem, Ruby_on_Rails"
+tags: "Gem, Ruby on Rails"
 ---
 
 # carrierwave

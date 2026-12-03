@@ -1,5 +1,5 @@
 ---
-tags: "API, 設計, Ruby_on_Rails_設計"
+tags: "API, 設計, Ruby on Rails 設計"
 ---
 
 # API設計

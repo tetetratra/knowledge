@@ -1,5 +1,5 @@
 ---
-tags: "RubyKaigi_2022, Ruby, TracePoint"
+tags: "RubyKaigi 2022, Ruby, TracePoint"
 ---
 
 # Hunting Production Memory Leaks with Heap Sampling

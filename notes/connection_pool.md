@@ -1,5 +1,5 @@
 ---
-tags: "gem, Ruby_on_Rails, コネクションプール"
+tags: "gem, Ruby on Rails, コネクションプール"
 ---
 
 # connection_pool

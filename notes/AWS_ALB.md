@@ -2,7 +2,7 @@
 tags: "AWS, Application Load Balancer, ALB, Network Load Balancer, NLB, TLS, HTTPS, セキュリティ"
 ---
 
-# AWS_ALB
+# AWS ALB
 
 - AWS Application Load Balancer
   - 一気に大量のアクセスを流すと詰まるので、暖気運転する必要がある。

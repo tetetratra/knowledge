@@ -1,5 +1,5 @@
 ---
-tags: "プログラミング言語, Misreading_Chat"
+tags: "プログラミング言語, Misreading Chat"
 ---
 
 # Haskell

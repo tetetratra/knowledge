@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, Rack, HTTP, ALB, ストリーミング"
+tags: "Ruby on Rails, Rack, HTTP, ALB, ストリーミング"
 ---
 
 # RackのETagミドルウェアはストリーミングを止める

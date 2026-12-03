@@ -1,5 +1,5 @@
 ---
-tags: "Google_Chrome"
+tags: "Google Chrome"
 ---
 
 # chrome dev tool

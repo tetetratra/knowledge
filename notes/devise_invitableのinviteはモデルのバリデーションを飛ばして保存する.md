@@ -1,5 +1,5 @@
 ---
-tags: "devise, Gem, Ruby_on_Rails, バリデーション, 認証"
+tags: "devise, Gem, Ruby on Rails, バリデーション, 認証"
 ---
 
 # devise_invitableのinvite!はモデルのバリデーションを飛ばして保存する

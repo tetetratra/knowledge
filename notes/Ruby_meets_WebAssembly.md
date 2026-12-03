@@ -1,5 +1,5 @@
 ---
-tags: "RubyKaigi_2022, WebAssembly, wasm, wasi, Ruby"
+tags: "RubyKaigi 2022, WebAssembly, wasm, wasi, Ruby"
 ---
 
 # Ruby meets WebAssembly

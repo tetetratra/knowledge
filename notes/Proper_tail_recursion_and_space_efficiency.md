@@ -1,5 +1,5 @@
 ---
-tags: "ACM, SIGPLAN, CPS, tail_call, tail_call_optimization, 末尾再帰"
+tags: "ACM, SIGPLAN, CPS, tail call, tail call optimization, 末尾再帰"
 ---
 
 # Proper tail recursion and space efficiency

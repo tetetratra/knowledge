@@ -1,5 +1,5 @@
 ---
-tags: "Git, バージョン管理, github actions"
+tags: "Git, バージョン管理, GitHub Actions"
 ---
 
 # GitHub

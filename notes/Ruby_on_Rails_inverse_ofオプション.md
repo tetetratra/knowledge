@@ -1,5 +1,5 @@
 ---
-tags: "inverse_of, Ruby on Rails, Ruby_on_Rails_マイグレーション"
+tags: "inverse_of, Ruby on Rails, Ruby on Rails マイグレーション"
 ---
 
 # Ruby on Rails inverse_ofオプション

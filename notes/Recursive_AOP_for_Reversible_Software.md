@@ -1,5 +1,5 @@
 ---
-tags: "AOP, Aspect_Oriented_Programming, reversible computing, 可逆的コンピューティング, Janus, Erlang"
+tags: "AOP, Aspect Oriented Programming, reversible computing, 可逆的コンピューティング, Janus, Erlang"
 ---
 
 # Recursive AOP for Reversible Software

@@ -1,5 +1,5 @@
 ---
-tags: "テスト, RSpec, Ruby_on_Rails_test, コーディング"
+tags: "テスト, RSpec, Ruby on Rails test, コーディング"
 ---
 
 # RSpec スタイルガイド

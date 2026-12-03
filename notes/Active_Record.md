@@ -1,5 +1,5 @@
 ---
-tags: "Ruby_on_Rails, Ruby_on_Rails_model, DB, データベース, ORM, SQL, ログ, activerecord-import, bulk_insert, find_each や in_batchesはクエリキャッシュが無効化されている, リードレプリカ, find_each, preload, N+1, distribute_reads, 複数データベース"
+tags: "Ruby on Rails, Ruby on Rails model, DB, データベース, ORM, SQL, ログ, activerecord-import, bulk_insert, find_each や in_batchesはクエリキャッシュが無効化されている, リードレプリカ, find_each, preload, N+1, distribute_reads, 複数データベース"
 ---
 
 # Active Record

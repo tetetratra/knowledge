@@ -1,5 +1,5 @@
 ---
-tags: "devise, Gem, Ruby_on_Rails, 認証, テスト"
+tags: "devise, Gem, Ruby on Rails, 認証, テスト"
 ---
 
 # Deviseのパスワード再設定画面はトークンを検証せずに開ける
