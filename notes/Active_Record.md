@@ -59,3 +59,11 @@ SELECT "users".* FROM "users" WHERE "users"."id" >= 13 ORDER BY "users"."id" ASC
   - STGとかでは(リアルタイムに新規レコードの追加は起きなくて)気付けないから本当に注意
 - `where(created_at: Date.today)`のように、date型をdatetime型に渡してはいけない！
   - 型変換により`where created_at = '2020/01/01 00:00'`になってしまい、**0分0秒のレコードのみが対象になってしまう**
+- `first`や`last`の並び順の決まり方
+  - `order`を付けずにリレーションへ`first`、`last`、`second`などを呼ぶと、Rails は主キーなど（`implicit_order_column`、`query_constraints`、`primary_key`）で並べ替えてから1件を取る
+  - 主キーもないモデルでは並べ替えに使える列がなく、`ORDER BY`なしの SQL になる。どの行が返るかは DB 次第になる
+  - `config.active_record.raise_on_missing_required_finder_order_columns`（Rails 8.1 の既定値は`true`）
+    - 上の「並べ替えに使える列がない」場合に、`ActiveRecord::MissingRequiredOrderError`の例外にする設定。`false`だと非推奨の警告を出して従来どおり実行する
+    - 主キーのあるモデルでは何も変わらない
+    - `take`、`find`、`find_by`は並び順を使わないので対象外。読み込み済みのリレーションの`first`も、SQL を出さないので対象外
+  - 出典：rails/rails の`activerecord/lib/active_record/relation/finder_methods.rb`（v8.1 系）
