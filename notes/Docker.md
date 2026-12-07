@@ -75,3 +75,10 @@ tags: "docker-compose"
   - [《滅びの呪文》Docker Composeで作ったコンテナ、イメージ、ボリューム、ネットワークを一括完全消去する便利コマンド  - Qiita](https://qiita.com/suin/items/19d65e191b96a0079417)
     - `docker compose down --rmi all --volumes --remove-orphans`
     - volumeだけでいいなら `docker compose down --volumes`
+  - Compose のプロジェクト名
+    - Compose は、コンテナ、ネットワーク、ボリュームを「プロジェクト」という単位でまとめて管理し、それぞれの名前の先頭にプロジェクト名を付ける
+    - プロジェクト名は、`-p` オプション、環境変数 `COMPOSE_PROJECT_NAME`、compose ファイルの最上位の `name:` の順に探して決まる。どれもなければ、compose ファイルのあるディレクトリの名前になる
+    - そのため、同じリポジトリを別の場所（git worktree など）に置いても、ディレクトリ名が同じなら同じプロジェクトとして扱われる
+      - 片方で `up` すると、もう片方で動いていたコンテナがそちらのコードで作り直される。名前付きボリュームも共有される
+    - プロジェクト名を変えても、ホスト側のポートや `container_name` を固定で書いていると衝突するので、同時には起動できない
+    - [Specify a project name | Docker Docs](https://docs.docker.com/compose/how-tos/project-name/)

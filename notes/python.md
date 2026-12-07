@@ -1,5 +1,5 @@
 ---
-tags: "プログラミング言語, virtualenv, pip, pyenv"
+tags: "プログラミング言語, virtualenv, pip, pyenv, datetime"
 ---
 
 # python
@@ -66,3 +66,9 @@ class Klas:
   - pyenv, virturalenv, 図にすると
 - ![図](../assets/5cade2cbe61b67cacd9e21e113110a583dc70f627627b9f75780f0e8ec186c04.png)
   - [Python パッケージングの標準を知ろう - Tech Blog - Recruit Engineer](https://engineer.recruit-lifestyle.co.jp/techblog/2019-12-25-python-packaging-specs/)
+- **datetime が扱える範囲**
+  - `date` と `datetime` が表せるのは、0001-01-01（`date.min`）から 9999-12-31（`date.max`）まで。0年や負の年はない
+  - `date ± timedelta` の結果がこの範囲を出ると、上に出ても下に出ても同じ `OverflowError` になる。下回るとき専用の例外はない
+    - Ruby の `Date` は範囲を出てもエラーにならず、0000-12-31 や 10000-01-01 を返す
+  - `timedelta` にも範囲があり、日数は ±999999999 まで。超える値を渡すと、`timedelta` を作る時点で `OverflowError` になる
+  - `int` には桁数の上限がないので、巨大な整数は読み込みまでは成功し、`timedelta` に渡したところで初めて失敗する

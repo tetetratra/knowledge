@@ -105,6 +105,11 @@ DE: deployingブランチのsquashコミット
     - >大きな機能の中にいくつものサブ機能があり、そのサブ機能を複数人で開発する。
       - [チーム開発で Epic branch を運用した話-フリューテックブログ | Furyu Tech Blog](https://tech.furyu.jp/p7121/)
     - `epic: 大作`
+  - hotfix ブランチ
+    - 本番で動いているバージョンの不具合を、次のリリースを待たずにすぐ直すためのブランチ
+    - 本番のバージョンを表す master から切り、直したら master と develop の両方にマージする
+      - develop にも入れるのは、次のリリースで同じ不具合が戻らないようにするため
+    - develop ではなく master から切るので、develop にある開発中の変更を本番に一緒に出さずに済む
 - `git rebase --onto`
   - master→A→B→C→D と来て、C→D は別プルリクにしたいようなときに使える
   - [git rebase --onto を使って、まずは自分だけ幸せになる - Qiita](https://qiita.com/kyanro@github/items/d0111b07022494457b75)

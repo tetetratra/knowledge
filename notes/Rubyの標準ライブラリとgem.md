@@ -15,6 +15,10 @@ default gem と bundled gem
 - default gems
   - gem install OK
   - ruby/ruby 内
+  - ある Ruby に同梱されているバージョンは、ruby/ruby のそのバージョンのタグにある `lib/{gem名}/version.rb` で決まる
+    - Ruby のパッチリリースでも、同梱のバージョンが上がることがある
+    - リリースのお知らせに、同梱のバージョンの変更がすべて載るとは限らない。「お知らせに記述がないので変わっていない」とは言い切れない
+    - 手元の Ruby では `gem list {gem名}` で確かめられる。同梱のバージョンには `default:` と付く
 - bundled gems
   - gem install OK
   - ruby/ruby 外
