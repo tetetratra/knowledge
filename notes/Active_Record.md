@@ -127,3 +127,12 @@ end
 - find_eachとpreloadを組み合わせた場合でも、find_each内部で1000件ごとにpreloadしてくれるからN+1は起きない
   - find_eachというよりもpreloadの機能
   - preloadを付けると、そのクエリを取得するときに紐づいたテーブルのレコードも取得するようになるので、1000件取得時に一緒に取ってくれる
+- モデルが持つ列の情報（列名・型）を読み込むタイミング
+  - 既定では、プロセスの起動時ではなく、そのモデルを初めて使ったとき（属性に触れる、クエリを組み立てるなど）に、DB からテーブルの定義を読み込む
+  - 読み込んだ列の情報はプロセスの中で使い回し、読み直さない
+    - そのため、プロセスが列の情報を読み込んだ後にマイグレーションで列を足しても、そのプロセスはその列を知らないまま動く（その列の属性メソッドを呼ぶと NoMethodError になる）
+    - 読み直させるには、`Model.reset_column_information` を呼ぶか、プロセスを再起動する
+  - `config.eager_load = true` で起動時に読み込まれるのはクラスのコードだけで、それだけでは列の情報は読み込まれない
+    - 例外として、本番などで、スキーマキャッシュ（`db/schema_cache.yml`）があり、`config.active_record.check_schema_cache_dump_version = false` のときは、起動時にそのファイルから列の情報を読んで属性メソッドを定義する
+    - 起動時に DB へ問い合わせないのは、DB が不調でもアプリを起動できるようにするため
+    - [rails/rails の activerecord/lib/active_record/railtie.rb（v7.2）の `active_record.define_attribute_methods`](https://github.com/rails/rails/blob/v7.2.2.2/activerecord/lib/active_record/railtie.rb#L145-L185)

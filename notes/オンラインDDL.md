@@ -8,6 +8,15 @@ tags: "データベース, マイグレーション, DB, SQL, MySQL, Kaigi on Ra
   - [MySQL :: MySQL 8.0 リファレンスマニュアル :: 15.12 InnoDB とオンライン DDL](https://dev.mysql.com/doc/refman/8.0/ja/innodb-online-ddl.html) (親ページ)
   - [MySQL :: MySQL 8.0 リファレンスマニュアル :: 15.12.1 オンライン DDL 操作](https://dev.mysql.com/doc/refman/8.0/ja/innodb-online-ddl-operations.html)
   - [MySQL :: MySQL 8.0 リファレンスマニュアル :: 15.12.6 オンライン DDL の制限事項](https://dev.mysql.com/doc/refman/8.0/ja/innodb-online-ddl-limitations.html)
+- オンラインDDLとは何か
+  - `ALTER TABLE` の実行中も、ほかの接続からそのテーブルを読み書き（DML）できるようにする仕組み
+  - `ALGORITHM=INSTANT` と `ALGORITHM=INPLACE` をまとめてオンラインDDLと呼ぶ。`ALGORITHM=COPY` は含まない
+    - COPY の間は、そのテーブルへの読み込みはできるが、書き込みは止まる
+  - 「オンライン」は、ほかの接続の読み書きを止めないという意味。速く終わるという意味ではない
+    - テーブルを作り直す INPLACE の操作（列の型の変更など）は、オンラインでも行数に比例して時間がかかる
+    - 一瞬で終わるのは、作り直しのない操作（INSTANT や、メタデータだけを変える INPLACE）
+  - `ALTER TABLE` を実行した接続は、オンラインDDLでも処理が終わるまで待たされる。裏で実行して先に制御を返す仕組みではない
+    - なので、マイグレーションの文が続くときは、前の ALTER が終わってから次の文が始まる
 **インデックス操作のオンライン DDL サポート**
 
 | 操作 | インスタント | インプレース | テーブルの再構築 | 同時 DML の許可 | メタデータの変更のみ |

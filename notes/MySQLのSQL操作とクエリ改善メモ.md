@@ -1,5 +1,5 @@
 ---
-tags: "DB, SQL, sqlap, スロークエリ, 複合インデックス, SELECT文の評価順序, ronsakucasual, 集計関数, リレーショナル代数, IDEF1X, 楽々ERDレッスン, SQL実践入門, 絵で見てわかるSQL Serverの仕組み, 達人が教えるWebパフォーマンスチューニング 〜ISUCONから学ぶ高速化の実践, SQLパフォーマンス詳解, NLJ, Nested Look Join, 複合主キー, タプル比較, Local Write Forwarding, LWF, ダークローンチ, LayerXテックアドカレ, MDL, SHOW PROCESSLIST"
+tags: "DB, SQL, sqlap, スロークエリ, 複合インデックス, SELECT文の評価順序, ronsakucasual, 集計関数, リレーショナル代数, IDEF1X, 楽々ERDレッスン, SQL実践入門, 絵で見てわかるSQL Serverの仕組み, 達人が教えるWebパフォーマンスチューニング 〜ISUCONから学ぶ高速化の実践, SQLパフォーマンス詳解, NLJ, Nested Look Join, 複合主キー, タプル比較, Local Write Forwarding, LWF, ダークローンチ, LayerXテックアドカレ, MDL, SHOW PROCESSLIST, EXPLAIN ANALYZE"
 ---
 
 # MySQLのSQL操作とクエリ改善メモ
@@ -94,6 +94,11 @@ SSHport:  22か、独自のポートか。
 - EXPLAIN
   - extra列に改善のヒントが書かれている
     - [MySQL :: MySQL 5.6 リファレンスマニュアル :: 8.8.2 EXPLAIN 出力フォーマット](https://dev.mysql.com/doc/refman/5.6/ja/explain-output.html#explain-extra-information)
+  - EXPLAIN ANALYZE
+    - `EXPLAIN` は実行計画（見積もり）を出すだけで、文を実行しない。`EXPLAIN ANALYZE` は文を実際に実行し、各ステップにかかった時間と読んだ行数の実測値を、見積もりと並べて返す
+    - 使えるのは、SELECT、複数テーブルの UPDATE と DELETE、TABLE だけ
+      - [MySQL :: MySQL 8.0 Reference Manual :: EXPLAIN Statement](https://dev.mysql.com/doc/refman/8.0/en/explain.html)
+    - `ALTER TABLE` などの DDL には使えない。なので、マイグレーションにかかる時間を `EXPLAIN ANALYZE` で事前に測ることはできない
 - `GROUP BY`と`ORDER BY`の両方にインデックスを付けたいけれど、指定するカラムが違うとき
   - → 複合インデックス をつかう?
 - 使われるインデックスは1テーブルにつき1つ!
