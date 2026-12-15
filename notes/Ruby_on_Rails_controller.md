@@ -34,3 +34,9 @@ tags: "Rails, strong parameters"
     - マスアサインメント：一気に渡すやつ
 - strong parametersで任意のHashや配列を受け取るには、`params.permit(key_name: {})`のようにする
   - `{ key_name: { 2023/11/01 => true, ... } }` のようなparamsを受け取りたいときなどに。
+- strong parametersの二重配列（`pets: [[:name]]`）は「ハッシュの配列」を表す記法
+  - Rails 8.0で追加された`params.expect`のための記法。`expect`では`pets: [:name]`はハッシュ1件だけを受け取り、配列を受け取るには二重配列で明示する
+  - 受け取れる値は、`pets: [{ name: "ポチ" }, ...]`と、`fields_for`が作る`pets: { "0" => { name: "ポチ" }, ... }`（キーがすべて番号のハッシュ）
+  - `permit`は互換性のため、一重の`pets: [:name]`のままでハッシュもハッシュの配列も受け取る
+  - `permit`に二重配列を渡したときの意味は8.0で変わった。7.2までは`flatten`されて一重と同じだったが、8.0以降はハッシュの配列だけを受け取り、ハッシュ1件（`pets: { name: "ポチ" }`）は捨てる
+    - 指定を組み立てるライブラリが配列をさらに配列で包んでいると、意図せずこの形になる
