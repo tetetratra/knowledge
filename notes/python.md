@@ -1,5 +1,5 @@
 ---
-tags: "プログラミング言語, virtualenv, pip, pyenv, datetime"
+tags: "プログラミング言語, virtualenv, pip, pyenv, datetime, 例外処理"
 ---
 
 # python
@@ -72,3 +72,8 @@ class Klas:
     - Ruby の `Date` は範囲を出てもエラーにならず、0000-12-31 や 10000-01-01 を返す
   - `timedelta` にも範囲があり、日数は ±999999999 まで。超える値を渡すと、`timedelta` を作る時点で `OverflowError` になる
   - `int` には桁数の上限がないので、巨大な整数は読み込みまでは成功し、`timedelta` に渡したところで初めて失敗する
+- **例外のメッセージ**
+  - Python 3 の例外に `message` 属性はない。`e.message` と書くと `AttributeError` になる
+    - Python 2 にはあったが、[PEP 352](https://peps.python.org/pep-0352/) で非推奨になり、Python 3 でなくなった
+  - メッセージは `str(e)` で取り出す。f-string の `{e}` も同じ文字列になる
+  - 例外に渡した引数は `e.args` にタプルで入っている。`str(e)` は、引数が1つならその文字列、2つ以上ならタプルの表記を返す
