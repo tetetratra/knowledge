@@ -1,5 +1,5 @@
 ---
-tags: "docker-compose"
+tags: "docker-compose, ログ"
 ---
 
 # Docker
@@ -82,3 +82,11 @@ tags: "docker-compose"
       - 片方で `up` すると、もう片方で動いていたコンテナがそちらのコードで作り直される。名前付きボリュームも共有される
     - プロジェクト名を変えても、ホスト側のポートや `container_name` を固定で書いていると衝突するので、同時には起動できない
     - [Specify a project name | Docker Docs](https://docs.docker.com/compose/how-tos/project-name/)
+  - `docker logs`
+    - コンテナのメインプロセスが標準出力と標準エラー出力に書いた内容は、Docker がコンテナごとに保存している。`docker logs コンテナ名` は、それを後から取り出すコマンド
+    - 保存するときに、どちらの出力かの区別も記録される。`docker logs` は、標準出力の分を自分の標準出力に、標準エラー出力の分を自分の標準エラー出力に出す
+      - `docker logs app > stdout.log 2> stderr.log` で、2つを別々のファイルに保存できる
+    - `--since` に時刻（`2026-01-01T10:00:00`）や長さ（`10m`）を渡すと、それより後の分だけが出る
+      - 操作の直前に時刻を控え、操作のあとに `--since` で取り出せば、アプリのログ設定を変えずに、その操作のあいだの出力だけを保存できる
+      - 絞る基準は時刻だけなので、同じ時間に動いた別の処理の出力も入る
+    - TTY を割り当てたコンテナ（`docker run -t`、compose の `tty: true`）では、2つの出力が混ざり、すべて標準出力として出る
